@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "quantitative-risk-engine",
+  "module": "risk",
+  "version": "0.1.0",
+  "purpose": "Measure portfolio loss distributions and identify how model assumptions affect tail-risk estimates.",
+  "capabilities": [
+    "Historical VaR and fractional-tail expected shortfall",
+    "Gaussian VaR / expected shortfall",
+    "EWMA covariance and linear scenario shocks",
+    "Drawdown and circular block bootstrap uncertainty",
+    "Exact binomial VaR exception test"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": "date, asset columns with decimal simple returns",
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}

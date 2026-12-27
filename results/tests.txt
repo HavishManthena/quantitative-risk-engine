@@ -1,0 +1,13 @@
+unittest.case.FunctionTestCase (test_bootstrap_reproducible) ... ok
+unittest.case.FunctionTestCase (test_cov_recursion) ... ok
+unittest.case.FunctionTestCase (test_exception_counts) ... ok
+unittest.case.FunctionTestCase (test_fractional_tail) ... ok
+unittest.case.FunctionTestCase (test_gaussian_constant) ... ok
+unittest.case.FunctionTestCase (test_pnl_and_drawdown) ... ok
+unittest.case.FunctionTestCase (test_reject_inputs) ... ok
+unittest.case.FunctionTestCase (test_tail_order) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

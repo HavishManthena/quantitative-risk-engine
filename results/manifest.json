@@ -1,0 +1,14 @@
+{
+  "experiment_id": "quantitative-risk-engine-demo-v0.1",
+  "version": "0.1.0",
+  "data_classification": "synthetic correlated normal returns; seed 42",
+  "python": "3.12.16",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "tests_passed": 8,
+  "command": "python demo.py",
+  "status": "local_functional_validation",
+  "empirical_trading_claim": false
+}

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantitative-risk-engine"
+version = "0.1.0"
+description = "Measure portfolio loss distributions and identify how model assumptions affect tail-risk estimates."
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5", "scipy==1.17.0", "pandas==2.2.3"]
+
+[tool.setuptools]
+py-modules = ["risk"]
