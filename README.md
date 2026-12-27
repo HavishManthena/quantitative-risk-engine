@@ -14,6 +14,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Drawdown and circular block bootstrap uncertainty
 - Exact binomial VaR exception test
 
+## Experiment snapshot
+
+![Historical vs Gaussian tail risk](results/figure.png)
+
+Two tail estimators applied to the same 1,000 simulated return observations. ES gives a measure of the magnitude of losses in the tail, not a forecast of a worst-case maximum.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
